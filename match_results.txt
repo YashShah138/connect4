@@ -1,0 +1,133 @@
+
+=== Game 1: Yash is red (+1), Opponent is yellow (-1) ===
+Yash took a total of 0.252 seconds
+Opponent took a total of 119.06 seconds
+The winner is Yash (1)
+Turns Taken: 37
+[[ 1  0 -1 -1 -1  1  0]
+ [-1  0  1  1  1 -1  0]
+ [ 1  0 -1  1 -1  1  1]
+ [-1  1  1  1 -1 -1 -1]
+ [ 1 -1 -1 -1  1 -1  1]
+ [-1  1 -1  1 -1  1  1]]
+-> Yash | time Yash 0.3s, Opponent 119.1s
+
+=== Game 2: Yash is red (+1), Opponent is yellow (-1) ===
+Yash took a total of 0.254 seconds
+Opponent took a total of 119.022 seconds
+The winner is Yash (1)
+Turns Taken: 37
+[[ 1  0 -1 -1 -1  1  0]
+ [-1  0  1  1  1 -1  0]
+ [ 1  0 -1  1 -1  1  1]
+ [-1  1  1  1 -1 -1 -1]
+ [ 1 -1 -1 -1  1 -1  1]
+ [-1  1 -1  1 -1  1  1]]
+-> Yash | time Yash 0.3s, Opponent 119.0s
+
+=== Game 3: Yash is red (+1), Opponent is yellow (-1) ===
+Yash took a total of 0.295 seconds
+Opponent took a total of 119.1 seconds
+The winner is Yash (1)
+Turns Taken: 37
+[[ 1  0 -1 -1 -1  1  0]
+ [-1  0  1  1  1 -1  0]
+ [ 1  0 -1  1 -1  1  1]
+ [-1  1  1  1 -1 -1 -1]
+ [ 1 -1 -1 -1  1 -1  1]
+ [-1  1 -1  1 -1  1  1]]
+-> Yash | time Yash 0.3s, Opponent 119.1s
+
+=== Game 4: Yash is red (+1), Opponent is yellow (-1) ===
+Yash took a total of 0.259 seconds
+Opponent took a total of 119.247 seconds
+The winner is Yash (1)
+Turns Taken: 37
+[[ 1  0 -1 -1 -1  1  0]
+ [-1  0  1  1  1 -1  0]
+ [ 1  0 -1  1 -1  1  1]
+ [-1  1  1  1 -1 -1 -1]
+ [ 1 -1 -1 -1  1 -1  1]
+ [-1  1 -1  1 -1  1  1]]
+-> Yash | time Yash 0.3s, Opponent 119.2s
+
+=== Game 5: Yash is red (+1), Opponent is yellow (-1) ===
+Yash took a total of 0.258 seconds
+Opponent took a total of 119.104 seconds
+The winner is Yash (1)
+Turns Taken: 37
+[[ 1  0 -1 -1 -1  1  0]
+ [-1  0  1  1  1 -1  0]
+ [ 1  0 -1  1 -1  1  1]
+ [-1  1  1  1 -1 -1 -1]
+ [ 1 -1 -1 -1  1 -1  1]
+ [-1  1 -1  1 -1  1  1]]
+-> Yash | time Yash 0.3s, Opponent 119.1s
+
+=== Game 6: Opponent is red (+1), Yash is yellow (-1) ===
+Opponent took a total of 130.499 seconds
+Yash took a total of 0.222 seconds
+The winner is Yash (-1)
+Turns Taken: 34
+[[-1  0  1 -1 -1  0 -1]
+ [ 1  0  1  1  1  0  1]
+ [-1 -1 -1 -1 -1  0 -1]
+ [ 1  1 -1  1  1  0  1]
+ [-1  1  1 -1 -1  0 -1]
+ [-1  1  1  1 -1  0  1]]
+-> Yash | time Yash 0.2s, Opponent 130.5s
+
+=== Game 7: Opponent is red (+1), Yash is yellow (-1) ===
+Opponent took a total of 130.496 seconds
+Yash took a total of 0.223 seconds
+The winner is Yash (-1)
+Turns Taken: 34
+[[-1  0  1 -1 -1  0 -1]
+ [ 1  0  1  1  1  0  1]
+ [-1 -1 -1 -1 -1  0 -1]
+ [ 1  1 -1  1  1  0  1]
+ [-1  1  1 -1 -1  0 -1]
+ [-1  1  1  1 -1  0  1]]
+-> Yash | time Yash 0.2s, Opponent 130.5s
+
+=== Game 8: Opponent is red (+1), Yash is yellow (-1) ===
+Opponent took a total of 130.494 seconds
+Yash took a total of 0.221 seconds
+The winner is Yash (-1)
+Turns Taken: 34
+[[-1  0  1 -1 -1  0 -1]
+ [ 1  0  1  1  1  0  1]
+ [-1 -1 -1 -1 -1  0 -1]
+ [ 1  1 -1  1  1  0  1]
+ [-1  1  1 -1 -1  0 -1]
+ [-1  1  1  1 -1  0  1]]
+-> Yash | time Yash 0.2s, Opponent 130.5s
+
+=== Game 9: Opponent is red (+1), Yash is yellow (-1) ===
+Opponent took a total of 130.549 seconds
+Yash took a total of 0.221 seconds
+The winner is Yash (-1)
+Turns Taken: 34
+[[-1  0  1 -1 -1  0 -1]
+ [ 1  0  1  1  1  0  1]
+ [-1 -1 -1 -1 -1  0 -1]
+ [ 1  1 -1  1  1  0  1]
+ [-1  1  1 -1 -1  0 -1]
+ [-1  1  1  1 -1  0  1]]
+-> Yash | time Yash 0.2s, Opponent 130.5s
+
+=== Game 10: Opponent is red (+1), Yash is yellow (-1) ===
+Opponent took a total of 130.478 seconds
+Yash took a total of 0.221 seconds
+The winner is Yash (-1)
+Turns Taken: 34
+[[-1  0  1 -1 -1  0 -1]
+ [ 1  0  1  1  1  0  1]
+ [-1 -1 -1 -1 -1  0 -1]
+ [ 1  1 -1  1  1  0  1]
+ [-1  1  1 -1 -1  0 -1]
+ [-1  1  1  1 -1  0  1]]
+-> Yash | time Yash 0.2s, Opponent 130.5s
+
+FINAL: {'Yash': 10, 'Opponent': 0, 'draw': 0}
+Winner: Yash
